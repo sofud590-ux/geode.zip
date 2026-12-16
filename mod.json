@@ -1,0 +1,50 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "yourname.ai-auto-deco",
+	"name": "AI Auto Deco",
+	"version": "v0.1.0",
+	"developer": "yourname",
+	"description": "Type a request, an AI decorates your level in the editor.",
+	"settings": {
+		"api-key": {
+			"type": "string",
+			"name": "Anthropic API key",
+			"description": "Your API key from console.anthropic.com. Stored locally on your device. Never share your Geode save data with anyone.",
+			"default": ""
+		},
+		"model": {
+			"type": "string",
+			"name": "Model",
+			"description": "Model name sent to the API.",
+			"default": "claude-sonnet-5-5"
+		},
+		"max-read-objects": {
+			"type": "int",
+			"name": "Max objects sent to AI",
+			"description": "Only this many objects are described to the AI (evenly sampled). Lower = cheaper.",
+			"default": 300,
+			"min": 20,
+			"max": 1500
+		},
+		"max-new-objects": {
+			"type": "int",
+			"name": "Max new objects",
+			"description": "The AI may add at most this many decoration objects per request.",
+			"default": 150,
+			"min": 10,
+			"max": 500
+		},
+		"deco-ids": {
+			"type": "string",
+			"name": "Allowed object IDs (optional)",
+			"description": "Comma separated IDs, e.g. 1011,1012. If set, the AI may only use these IDs.",
+			"default": ""
+		}
+	}
+}
