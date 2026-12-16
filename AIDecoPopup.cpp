@@ -193,7 +193,6 @@ void AIDecoPopup::onSend(CCObject*) {
 	req.header("x-api-key", apiKey);
 	req.header("anthropic-version", "2023-06-01");
 	req.header("content-type", "application/json");
-	req.timeout(std::chrono::seconds(120));
 	req.bodyJSON(payload);
 
 	this->setBusy(true);
