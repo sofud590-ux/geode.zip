@@ -6,10 +6,10 @@
 		"mac": "2.2091",
 		"ios": "2.2091"
 	},
-	"id": "yourname.ai-auto-deco",
+	"id": "mtgano.ai-auto-deco",
 	"name": "AI Auto Deco",
 	"version": "v0.1.0",
-	"developer": "yourname",
+	"developer": "mtgano",
 	"description": "Type a request, an AI decorates your level in the editor.",
 	"settings": {
 		"api-key": {
